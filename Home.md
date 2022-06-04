@@ -2,5 +2,6 @@
 
 ## Wiki Contents
 - [Home](https://github.com/ArbaazPatwari/Coding-Projects/wiki)
+- [Project 1 First Website](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Project-1-First-Website)
 - [Resources](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Resources)
-- [First Website]()
+- []()
