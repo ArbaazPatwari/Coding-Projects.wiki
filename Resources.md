@@ -4,11 +4,11 @@
 - [W3Schools Website](https://www.w3schools.com/) - Great for learning programming languages and reading their documentation.
 
 ## YouTube Channels
-- [Kevin Powell](https://www.youtube.com/kepowob) - HTML and CSS tutorials for web development
+- [Kevin Powell](https://www.youtube.com/kepowob) - HTML and CSS tutorials for web development.
 
 ## Google Resources
-- [Hex Color Picker](https://www.google.com/search?q=hex+color+picker) - Useful color picking tool that can also provide you with HSL and RGB values for a color
-- [Fonts and Icons](https://fonts.google.com/) - Library of web fonts and icons that can be imported or downloaded
+- [Hex Color Picker](https://www.google.com/search?q=hex+color+picker) - Useful color picking tool that can also provide you with HSL and RGB values for a color.
+- [Fonts and Icons](https://fonts.google.com/) - Library of web fonts and icons that can be imported or downloaded.
 
 ## Font Maker
-- [BitFontMaker2](https://www.pentacom.jp/pentacom/bitfontmaker2/) - Pixel art font maker
+- [BitFontMaker2](https://www.pentacom.jp/pentacom/bitfontmaker2/) - Pixel art font maker.
