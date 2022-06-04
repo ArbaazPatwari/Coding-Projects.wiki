@@ -3,4 +3,3 @@
 ## Wiki Contents
 1. [Home](https://github.com/ArbaazPatwari/Coding-Projects/wiki)
 2. [Resources](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Resources)
-3.
