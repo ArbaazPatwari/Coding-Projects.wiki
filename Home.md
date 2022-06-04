@@ -6,4 +6,5 @@
 - [Project 2 Simple Product App](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Project-2-Simple-Product-App)
 - [Project 3 titlecard](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Project-3-titlecard)
 - [Project 4 Zone of Malice](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Project-4-Zone-of-Malice)
+- [Project 5 CV and Resume]()
 - [Resources](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Resources)
