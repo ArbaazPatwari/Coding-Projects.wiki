@@ -11,4 +11,4 @@ Author: Arbaaz Patwari
 ![Resume_Image](https://github.com/ArbaazPatwari/Coding-Projects/blob/main/CV%20Project/Images/Resume%20CV%20(censored).png)
 
 Credits:
-1. [XML documentation](https://www.w3schools.com/xml/)
+1. XML documentation by W3Schools: https://www.w3schools.com/xml/
