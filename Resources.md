@@ -12,7 +12,7 @@
 ## YouTube Channels
 - [Kevin Powell](https://www.youtube.com/kepowob) - HTML and CSS tutorials for web development.
 - [Mike Dane](https://www.youtube.com/c/GiraffeAcademy) - Various programming tutorials including Python and PHP.
-- [Nelson Djalo](https://www.youtube.com/c/amigoscode) - Various programming tutorials including Java and Spring Boot.
+- [Amigoscode](https://www.youtube.com/c/amigoscode) - Various programming tutorials including Java and Spring Boot.
 - [freeCodeCamp](https://www.youtube.com/c/Freecodecamp) - Large library of programming tutorials including frontend, backend, frameworks and practices.
 
 ## Google Resources
