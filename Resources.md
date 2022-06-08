@@ -6,10 +6,14 @@
 ## MDN Web Docs
 - [MDN Web Docs](https://developer.mozilla.org/en-US/) - Great for learning web technologies with numerous examples and instructions.
 
+## Courses
+- [freeCodeCamp](https://www.freecodecamp.org/) - Online courses to teach you about web development, machine learning, databases.
+
 ## YouTube Channels
 - [Kevin Powell](https://www.youtube.com/kepowob) - HTML and CSS tutorials for web development.
 - [Mike Dane](https://www.youtube.com/c/GiraffeAcademy) - Various programming tutorials including Python and PHP.
 - [Nelson Djalo](https://www.youtube.com/c/amigoscode) - Various programming tutorials including Java and Spring Boot.
+- [freeCodeCamp](https://www.youtube.com/c/Freecodecamp) - Large library of programming tutorials including frontend, backend, frameworks and practices.
 
 ## Google Resources
 - [Hex Color Picker](https://www.google.com/search?q=hex+color+picker) - Useful color picking tool that can also provide you with HSL and RGB values for a color.
