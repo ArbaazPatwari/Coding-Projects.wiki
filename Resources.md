@@ -8,6 +8,8 @@
 
 ## YouTube Channels
 - [Kevin Powell](https://www.youtube.com/kepowob) - HTML and CSS tutorials for web development.
+- [Mike Dane](https://www.youtube.com/c/GiraffeAcademy) - Various programming tutorials including Python and PHP.
+- [Nelson Djalo](https://www.youtube.com/c/amigoscode) - Various programming tutorials including Java and Spring Boot.
 
 ## Google Resources
 - [Hex Color Picker](https://www.google.com/search?q=hex+color+picker) - Useful color picking tool that can also provide you with HSL and RGB values for a color.
