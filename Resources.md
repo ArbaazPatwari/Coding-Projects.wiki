@@ -3,6 +3,9 @@
 ## W3Schools
 - [W3Schools Website](https://www.w3schools.com/) - Great for learning programming languages and reading their documentation.
 
+## MDN Web Docs
+- [MDN Web Docs Website](https://developer.mozilla.org/en-US/) - Great for learning web technologies with numerous examples and instructions.
+
 ## YouTube Channels
 - [Kevin Powell](https://www.youtube.com/kepowob) - HTML and CSS tutorials for web development.
 
