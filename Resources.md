@@ -1,4 +1,4 @@
-### Useful List of Coding Resources that I use
+### A useful list of coding resources that I use
 
 ## W3Schools
 - [W3Schools](https://www.w3schools.com/) - Great for learning programming languages and reading their documentation.
