@@ -7,4 +7,5 @@
 - [Project 3 titlecard](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Project-3-titlecard)
 - [Project 4 Zone of Malice](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Project-4-Zone-of-Malice)
 - [Project 5 CV and Resume](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Project-5-CV-and-Resume)
+- [Project 6 spectre](#)
 - [Resources](https://github.com/ArbaazPatwari/Coding-Projects/wiki/Resources)
