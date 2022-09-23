@@ -6,6 +6,12 @@
 ## MDN Web Docs
 - [MDN Web Docs](https://developer.mozilla.org/en-US/) - Great for learning web technologies with numerous examples and instructions.
 
+## GitHub Docs
+- [GitHub Docs](https://docs.github.com/en) - Great for reading about GitHub features and various information.
+
+## Stack Overflow
+- [Stack Overflow](https://stackoverflow.com/) - Forum site that aids in code debugging and improvement.
+
 ## Courses
 - [freeCodeCamp](https://www.freecodecamp.org/) - Online courses to teach you about web development, machine learning, databases.
 
